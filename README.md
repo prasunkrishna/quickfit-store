@@ -2,8 +2,8 @@
 
 A responsive, frontend-only shopping flow built for the **Quickeee Software Development Intern** engineering assignment — inspired by **Myntra's** shopping clarity, **COS / Uniqlo's** editorial restraint, and a subtle **winter-editorial palette** (soft charcoal header, warm stone-taupe hero & footer, alabaster ground, winter burgundy, evergreen pine).
 
-**Live demo:** _(add deployed Vercel / Netlify / GitHub Pages URL)_  
-**Demo video:** _(add 1–2 min screen recording link)_
+**Live demo:** https://quickfit-store.vercel.app/  
+**Demo video (1m 56s):** https://drive.google.com/file/d/1Ju89DX6aCBCtBiHxA0enbiVcvbvNb6PW/view?usp=sharing
 
 ---
 
@@ -35,7 +35,7 @@ A responsive, frontend-only shopping flow built for the **Quickeee Software Deve
 ## Setup & Run Locally
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/prasunkrishna/quickfit-store.git
 cd quickfit-store
 npm install
 npm run dev

@@ -1,6 +1,6 @@
 # QUICKFIT — 5-Screen Fashion, Makeup & Perfume Shopping Flow
 
-A responsive, frontend-only shopping flow built for the **Quickeee Software Development Intern** engineering assignment — inspired by **Myntra's** shopping clarity, **COS / Uniqlo's** editorial restraint, and a subtle **winter palette** (snow white, cool alabaster, midnight slate, winter burgundy, evergreen pine).
+A responsive, frontend-only shopping flow built for the **Quickeee Software Development Intern** engineering assignment — inspired by **Myntra's** shopping clarity, **COS / Uniqlo's** editorial restraint, and a subtle **winter-editorial palette** (soft charcoal header, warm stone-taupe hero & footer, alabaster ground, winter burgundy, evergreen pine).
 
 **Live demo:** _(add deployed Vercel / Netlify / GitHub Pages URL)_  
 **Demo video:** _(add 1–2 min screen recording link)_

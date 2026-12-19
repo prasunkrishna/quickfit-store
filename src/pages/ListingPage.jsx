@@ -258,8 +258,8 @@ export function ListingPage() {
 
   return (
     <main className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 pt-4 sm:pt-6">
-      {/* Compact winter-editorial intro strip (keeps products above the fold!) */}
-      <section className="bg-frost px-5 sm:px-8 py-5 sm:py-6 mb-5 sm:mb-6 flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+      {/* Compact winter-editorial intro strip (warm taupe pairs with charcoal header & footer) */}
+      <section className="bg-taupe border border-taupe-border px-5 sm:px-8 py-5 sm:py-6 mb-5 sm:mb-6 flex flex-col sm:flex-row sm:items-end justify-between gap-2">
         <div>
           <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-burgundy">
             Winter Edit &apos;26
@@ -268,7 +268,7 @@ export function ListingPage() {
             Apparel, makeup &amp; fragrance — in 60 minutes.
           </h1>
         </div>
-        <p className="text-xs text-muted max-w-xs sm:text-right leading-relaxed">
+        <p className="text-xs text-[#514A41] max-w-xs sm:text-right leading-relaxed">
           Clean staples, everyday shades, and fine scents. Free delivery above ₹999.
         </p>
       </section>

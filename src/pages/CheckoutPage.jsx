@@ -315,7 +315,7 @@ export function CheckoutPage() {
           )}
 
           {/* Delivery address */}
-          <section className="border border-hairline p-5 space-y-4" aria-label="Delivery address">
+          <section className="bg-canvas border border-hairline p-5 space-y-4" aria-label="Delivery address">
             <div className="flex items-center justify-between gap-2 pb-3 border-b border-hairline">
               <div className="flex items-center gap-1.5 sm:gap-2 min-w-0">
                 <MapPin className="w-4 h-4 text-burgundy shrink-0" />
@@ -429,7 +429,7 @@ export function CheckoutPage() {
           </section>
 
           {/* Myntra-inspired vertical left tab payment container */}
-          <section className="border border-hairline" aria-label="Choose payment mode">
+          <section className="bg-canvas border border-hairline" aria-label="Choose payment mode">
             <div className="px-4 sm:px-5 py-3.5 border-b border-hairline flex flex-wrap items-center justify-between gap-x-2 gap-y-0.5 bg-snow">
               <h2 className="text-xs font-bold uppercase tracking-[0.12em] text-charcoal">
                 Choose payment mode

@@ -7,7 +7,7 @@ My first draft used a neo-brutalist vinyl store (cream dot-grid, heavy black bor
 For **QUICKFIT**, I studied **Myntra**, **Tira Beauty**, **Westside**, and **Uniqlo India**, and combined:
 - **Myntra's conversion usability:** 2-column `3:4` portrait grid on mobile (`360px`), sticky left filter rail on desktop + 2-pane `SORT | FILTER` bottom sheet on mobile, desktop hover Quick-Add sizes, distraction-free `BAG ···· COUPONS ···· PAYMENT` funnel header, horizontal Bag rows (`REMOVE | MOVE TO WISHLIST`), and a vertical left payment-mode tab rail.
 - **COS / Uniqlo restraint:** Borderless studio photography on a uniform cool frost-grey backdrop (`#F1F3F5`), `1px` structural hairlines (`#E3E5E9`), zero box shadows, generous whitespace.
-- **Subtle winter color palette (color only, zero gimmicks):** Snow white (`#FFFFFF` / `#F8F9FA`), frost alabaster (`#F1F3F5`), midnight slate charcoal (`#22252A`), restrained winter burgundy (`#6A1B29`) for discounts and active states, and evergreen pine (`#1F3A2E` on `#EEF4F1`) for savings and confirmations. Paired `Cormorant Garamond` (wordmark & display headings) with `DM Sans` (`tabular-nums` for `₹` alignment).
+- **Subtle winter-editorial palette (color only, zero gimmicks):** Soft charcoal header (`#26282C`, `#1C1E22` top bar) with warm ivory type and muted rosewood active underlines (`#D89AA4`), warm stone-taupe hero and footer (`#EAE3D9`), soft alabaster page ground (`#F9F7F4`) with crisp `#FFFFFF` cards/inputs, restrained winter burgundy (`#6A1B29`) for discounts and accents, and evergreen pine (`#1F3A2E` on `#EEF4F1`) for savings and confirmations. Paired `Cormorant Garamond` (wordmark & display headings) with `DM Sans` (`tabular-nums` for `₹` alignment).
 
 ## 2. Architecture & Key Engineering Decisions
 

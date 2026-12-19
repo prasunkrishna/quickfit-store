@@ -2,12 +2,17 @@
 
 @theme {
   --color-canvas: #FFFFFF;
-  --color-snow: #F8F9FA;
+  --color-page: #F9F7F4;
+  --color-snow: #F3EFE9;
   --color-frost: #F1F3F5;
   --color-blush: #F6F2F3;
-  --color-hairline: #E3E5E9;
+  --color-taupe: #EAE3D9;
+  --color-taupe-border: #D5CBBF;
+  --color-shell: #26282C;
+  --color-shell-top: #1C1E22;
+  --color-hairline: #E2DCD3;
   --color-slate: #7E8A97;
-  --color-muted: #5B626E;
+  --color-muted: #5B564F;
   --color-charcoal: #22252A;
   --color-burgundy: #6A1B29;
   --color-burgundy-dark: #521420;
@@ -21,7 +26,7 @@
 
 @layer base {
   html {
-    background-color: var(--color-canvas);
+    background-color: var(--color-page);
     color: var(--color-charcoal);
     font-family: var(--font-sans);
     -webkit-font-smoothing: antialiased;
@@ -31,7 +36,7 @@
   body {
     margin: 0;
     min-height: 100vh;
-    background-color: var(--color-canvas);
+    background-color: var(--color-page);
     color: var(--color-charcoal);
     overflow-x: clip;
   }

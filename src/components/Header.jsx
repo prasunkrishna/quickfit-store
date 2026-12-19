@@ -33,9 +33,9 @@ export function Header() {
   }
 
   return (
-    <header className="sticky top-0 z-40 bg-canvas/95 backdrop-blur-sm border-b border-hairline">
-      {/* Subtle winter charcoal announcement bar */}
-      <div className="bg-charcoal text-snow text-[11px] tracking-wide">
+    <header className="sticky top-0 z-40 bg-shell/95 backdrop-blur-sm border-b border-white/10">
+      {/* Subtle deep-charcoal announcement bar */}
+      <div className="bg-shell-top text-[#E6E2DC] text-[11px] tracking-wide">
         <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 h-7 flex items-center justify-between gap-2">
           <span className="truncate">
             <span className="sm:hidden">60-min Mumbai drop · Free above ₹999</span>
@@ -43,7 +43,7 @@ export function Header() {
               60-minute delivery across Mumbai · Free shipping above ₹999
             </span>
           </span>
-          <span className="hidden sm:inline text-snow/70 shrink-0 text-[10px] uppercase tracking-widest">
+          <span className="hidden sm:inline text-[#BEB8AE] shrink-0 text-[10px] uppercase tracking-widest">
             Demo store · Mock checkout
           </span>
         </div>
@@ -55,7 +55,7 @@ export function Header() {
           <div className="h-12 sm:h-16 flex items-center justify-between gap-3">
             <Link
               to="/"
-              className="font-serif text-[22px] sm:text-[26px] font-semibold tracking-[0.14em] text-charcoal shrink-0 leading-none"
+              className="font-serif text-[22px] sm:text-[26px] font-semibold tracking-[0.14em] text-[#F6F3EE] shrink-0 leading-none"
               aria-label="QUICKFIT Home"
             >
               QUICKFIT
@@ -72,10 +72,10 @@ export function Header() {
                       aria-current={isActive ? 'step' : undefined}
                       className={`inline-flex items-center gap-1 text-[11px] font-semibold tracking-[0.14em] pb-1 border-b-2 transition-colors whitespace-nowrap ${
                         isActive
-                          ? 'text-burgundy border-burgundy'
+                          ? 'text-[#F6F3EE] border-[#D89AA4]'
                           : isDone
-                            ? 'text-pine border-transparent hover:border-pine/40'
-                            : 'text-slate border-transparent hover:text-charcoal'
+                            ? 'text-[#9FCBB8] border-transparent hover:border-[#9FCBB8]/50'
+                            : 'text-[#9EA2A9] border-transparent hover:text-[#F6F3EE]'
                       }`}
                     >
                       {isDone && <Check className="w-3 h-3" />}
@@ -83,7 +83,7 @@ export function Header() {
                     </Link>
                     {idx < FUNNEL_STEPS.length - 1 && (
                       <span
-                        className="inline-block w-8 border-t border-dashed border-slate/60"
+                        className="inline-block w-8 border-t border-dashed border-white/25"
                         aria-hidden="true"
                       />
                     )}
@@ -92,7 +92,7 @@ export function Header() {
               })}
             </nav>
 
-            <span className="inline-flex items-center gap-1 sm:gap-1.5 text-[10px] sm:text-[11px] font-medium tracking-wider uppercase text-pine shrink-0">
+            <span className="inline-flex items-center gap-1 sm:gap-1.5 text-[10px] sm:text-[11px] font-medium tracking-wider uppercase text-[#9FCBB8] shrink-0">
               <Lock className="w-3 h-3 sm:w-3.5 sm:h-3.5" />
               <span className="sm:hidden">Secure</span>
               <span className="hidden sm:inline">100% Secure</span>
@@ -101,7 +101,7 @@ export function Header() {
 
           <nav
             aria-label="Checkout progress"
-            className="sm:hidden border-t border-hairline h-9 flex items-center justify-center gap-2.5"
+            className="sm:hidden border-t border-white/10 h-9 flex items-center justify-center gap-2.5"
           >
             {FUNNEL_STEPS.map((step, idx) => {
               const isActive = idx === currentStepIndex
@@ -113,10 +113,10 @@ export function Header() {
                     aria-current={isActive ? 'step' : undefined}
                     className={`inline-flex items-center gap-1 text-[10px] font-semibold tracking-[0.12em] py-1 border-b-2 transition-colors whitespace-nowrap ${
                       isActive
-                        ? 'text-burgundy border-burgundy'
+                        ? 'text-[#F6F3EE] border-[#D89AA4]'
                         : isDone
-                          ? 'text-pine border-transparent'
-                          : 'text-slate border-transparent'
+                          ? 'text-[#9FCBB8] border-transparent'
+                          : 'text-[#9EA2A9] border-transparent'
                     }`}
                   >
                     {isDone && <Check className="w-3 h-3" />}
@@ -124,7 +124,7 @@ export function Header() {
                   </Link>
                   {idx < FUNNEL_STEPS.length - 1 && (
                     <span
-                      className="inline-block w-5 border-t border-dashed border-slate/50"
+                      className="inline-block w-5 border-t border-dashed border-white/25"
                       aria-hidden="true"
                     />
                   )}
@@ -141,7 +141,7 @@ export function Header() {
               <Link
                 to="/"
                 onClick={() => setActiveCategory('All')}
-                className="font-serif text-[26px] sm:text-[28px] font-semibold tracking-[0.14em] text-charcoal shrink-0 leading-none"
+                className="font-serif text-[26px] sm:text-[28px] font-semibold tracking-[0.14em] text-[#F6F3EE] shrink-0 leading-none"
                 aria-label="QUICKFIT Home"
               >
                 QUICKFIT
@@ -157,8 +157,8 @@ export function Header() {
                       onClick={() => handleCategoryClick(cat)}
                       className={`text-xs font-semibold uppercase tracking-[0.12em] py-1.5 border-b-2 transition-colors cursor-pointer whitespace-nowrap ${
                         active
-                          ? 'text-burgundy border-burgundy'
-                          : 'text-charcoal/80 border-transparent hover:text-charcoal hover:border-hairline'
+                          ? 'text-[#F6F3EE] border-[#D89AA4]'
+                          : 'text-[#CBC5BC] border-transparent hover:text-[#F6F3EE] hover:border-white/25'
                       }`}
                     >
                       {cat}
@@ -174,7 +174,7 @@ export function Header() {
                 <label htmlFor="header-search" className="sr-only">
                   Search apparel, makeup, perfumes
                 </label>
-                <Search className="w-4 h-4 text-muted absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" />
+                <Search className="w-4 h-4 text-[#B9B3AA] absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" />
                 <input
                   id="header-search"
                   type="search"
@@ -184,14 +184,14 @@ export function Header() {
                     if (pathname !== '/') navigate('/')
                   }}
                   placeholder="Search shirts, lipstick, oud…"
-                  className="w-full h-9 pl-9 pr-8 bg-frost border border-transparent focus:border-hairline focus:bg-canvas text-xs text-charcoal placeholder:text-muted/80 rounded-sm transition-colors"
+                  className="w-full h-9 pl-9 pr-8 bg-[#34373D] border border-white/10 focus:border-white/30 focus:bg-[#3B3F46] text-xs text-[#F6F3EE] placeholder:text-[#B9B3AA] rounded-sm transition-colors"
                 />
                 {searchQuery && (
                   <button
                     type="button"
                     onClick={() => setSearchQuery('')}
                     aria-label="Clear search"
-                    className="p-1 text-muted hover:text-charcoal absolute right-2 top-1/2 -translate-y-1/2 cursor-pointer"
+                    className="p-1 text-[#B9B3AA] hover:text-[#F6F3EE] absolute right-2 top-1/2 -translate-y-1/2 cursor-pointer"
                   >
                     <X className="w-3.5 h-3.5" />
                   </button>
@@ -202,7 +202,7 @@ export function Header() {
                 type="button"
                 onClick={() => setMobileSearchOpen((v) => !v)}
                 aria-label="Toggle search"
-                className="md:hidden w-9 h-9 inline-flex items-center justify-center text-charcoal cursor-pointer"
+                className="md:hidden w-9 h-9 inline-flex items-center justify-center text-[#F6F3EE] cursor-pointer"
               >
                 {mobileSearchOpen ? <X className="w-5 h-5" /> : <Search className="w-5 h-5" />}
               </button>
@@ -210,14 +210,14 @@ export function Header() {
               <Link
                 to="/?wishlist=1"
                 aria-label={`Saved items (${wishlist.length})`}
-                className="relative inline-flex items-center gap-1.5 text-xs font-medium text-charcoal hover:text-burgundy transition-colors min-h-[38px] px-1"
+                className="relative inline-flex items-center gap-1.5 text-xs font-medium text-[#F6F3EE] hover:text-[#E5B3BC] transition-colors min-h-[38px] px-1"
               >
                 <Heart className="w-[18px] h-[18px]" />
                 <span className="hidden xl:inline text-[11px] uppercase tracking-wider font-semibold">
                   Wishlist
                 </span>
                 {wishlist.length > 0 && (
-                  <span className="text-[10px] font-semibold tabular-nums text-burgundy">
+                  <span className="text-[10px] font-semibold tabular-nums text-[#E5B3BC]">
                     ({wishlist.length})
                   </span>
                 )}
@@ -226,14 +226,14 @@ export function Header() {
               <Link
                 to="/bag"
                 aria-label={`Open bag with ${totals.itemCount} ${totals.itemCount === 1 ? 'item' : 'items'}`}
-                className="inline-flex items-center gap-1.5 text-xs font-medium text-charcoal hover:text-burgundy transition-colors min-h-[38px] px-1"
+                className="inline-flex items-center gap-1.5 text-xs font-medium text-[#F6F3EE] hover:text-[#E5B3BC] transition-colors min-h-[38px] px-1"
               >
                 <span className="relative">
                   <ShoppingBag className="w-[18px] h-[18px]" />
                   {totals.itemCount > 0 && (
                     <span
                       key={bagPulseKey}
-                      className={`tabular-nums absolute -top-1.5 -right-2 min-w-[16px] h-[16px] px-1 rounded-full bg-burgundy text-white text-[10px] font-bold flex items-center justify-center ${
+                      className={`tabular-nums absolute -top-1.5 -right-2 min-w-[16px] h-[16px] px-1 rounded-full bg-[#922C3E] text-white text-[10px] font-bold flex items-center justify-center ${
                         bagPulseKey > 0 ? 'animate-badge-pop' : ''
                       }`}
                     >
@@ -254,7 +254,7 @@ export function Header() {
                 <label htmlFor="mobile-search" className="sr-only">
                   Search products
                 </label>
-                <Search className="w-4 h-4 text-muted absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" />
+                <Search className="w-4 h-4 text-[#B9B3AA] absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" />
                 <input
                   id="mobile-search"
                   type="search"
@@ -265,14 +265,14 @@ export function Header() {
                     if (pathname !== '/') navigate('/')
                   }}
                   placeholder="Search shirts, lipstick, oud…"
-                  className="w-full h-10 pl-9 pr-9 bg-frost border border-hairline text-sm text-charcoal rounded-sm"
+                  className="w-full h-10 pl-9 pr-9 bg-[#34373D] border border-white/15 text-sm text-[#F6F3EE] placeholder:text-[#B9B3AA] rounded-sm"
                 />
                 {searchQuery && (
                   <button
                     type="button"
                     onClick={() => setSearchQuery('')}
                     aria-label="Clear search"
-                    className="p-2 text-muted hover:text-charcoal absolute right-1 top-1/2 -translate-y-1/2 cursor-pointer"
+                    className="p-2 text-[#B9B3AA] hover:text-[#F6F3EE] absolute right-1 top-1/2 -translate-y-1/2 cursor-pointer"
                   >
                     <X className="w-4 h-4" />
                   </button>

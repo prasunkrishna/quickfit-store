@@ -50,31 +50,73 @@ export function Header() {
       </div>
 
       {isFunnel ? (
-        /* Myntra-inspired distraction-free funnel header */
-        <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-3">
-          <Link
-            to="/"
-            className="font-serif text-[26px] font-semibold tracking-[0.14em] text-charcoal shrink-0 leading-none"
-            aria-label="QUICKFIT Home"
-          >
-            QUICKFIT
-          </Link>
+        /* Myntra-inspired distraction-free funnel header (2-row on mobile to avoid crowding at 360px) */
+        <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="h-12 sm:h-16 flex items-center justify-between gap-3">
+            <Link
+              to="/"
+              className="font-serif text-[22px] sm:text-[26px] font-semibold tracking-[0.14em] text-charcoal shrink-0 leading-none"
+              aria-label="QUICKFIT Home"
+            >
+              QUICKFIT
+            </Link>
 
-          <nav aria-label="Checkout progress" className="flex items-center gap-2 sm:gap-4">
+            <nav aria-label="Checkout progress" className="hidden sm:flex items-center gap-4">
+              {FUNNEL_STEPS.map((step, idx) => {
+                const isActive = idx === currentStepIndex
+                const isDone = idx < currentStepIndex
+                return (
+                  <div key={step.path} className="flex items-center gap-4">
+                    <Link
+                      to={step.path}
+                      aria-current={isActive ? 'step' : undefined}
+                      className={`inline-flex items-center gap-1 text-[11px] font-semibold tracking-[0.14em] pb-1 border-b-2 transition-colors whitespace-nowrap ${
+                        isActive
+                          ? 'text-burgundy border-burgundy'
+                          : isDone
+                            ? 'text-pine border-transparent hover:border-pine/40'
+                            : 'text-slate border-transparent hover:text-charcoal'
+                      }`}
+                    >
+                      {isDone && <Check className="w-3 h-3" />}
+                      <span>{step.label}</span>
+                    </Link>
+                    {idx < FUNNEL_STEPS.length - 1 && (
+                      <span
+                        className="inline-block w-8 border-t border-dashed border-slate/60"
+                        aria-hidden="true"
+                      />
+                    )}
+                  </div>
+                )
+              })}
+            </nav>
+
+            <span className="inline-flex items-center gap-1 sm:gap-1.5 text-[10px] sm:text-[11px] font-medium tracking-wider uppercase text-pine shrink-0">
+              <Lock className="w-3 h-3 sm:w-3.5 sm:h-3.5" />
+              <span className="sm:hidden">Secure</span>
+              <span className="hidden sm:inline">100% Secure</span>
+            </span>
+          </div>
+
+          <nav
+            aria-label="Checkout progress"
+            className="sm:hidden border-t border-hairline h-9 flex items-center justify-center gap-2.5"
+          >
             {FUNNEL_STEPS.map((step, idx) => {
               const isActive = idx === currentStepIndex
               const isDone = idx < currentStepIndex
               return (
-                <div key={step.path} className="flex items-center gap-2 sm:gap-4">
+                <div key={step.path} className="flex items-center gap-2.5">
                   <Link
                     to={step.path}
                     aria-current={isActive ? 'step' : undefined}
-                    className={`inline-flex items-center gap-1 text-[11px] font-semibold tracking-[0.14em] pb-1 border-b-2 transition-colors whitespace-nowrap ${
+                    className={`inline-flex items-center gap-1 text-[10px] font-semibold tracking-[0.12em] py-1 border-b-2 transition-colors whitespace-nowrap ${
                       isActive
                         ? 'text-burgundy border-burgundy'
                         : isDone
-                          ? 'text-pine border-transparent hover:border-pine/40'
-                          : 'text-slate border-transparent hover:text-charcoal'
+                          ? 'text-pine border-transparent'
+                          : 'text-slate border-transparent'
                     }`}
                   >
                     {isDone && <Check className="w-3 h-3" />}
@@ -82,7 +124,7 @@ export function Header() {
                   </Link>
                   {idx < FUNNEL_STEPS.length - 1 && (
                     <span
-                      className="hidden sm:inline-block w-8 border-t border-dashed border-slate/60"
+                      className="inline-block w-5 border-t border-dashed border-slate/50"
                       aria-hidden="true"
                     />
                   )}
@@ -90,12 +132,6 @@ export function Header() {
               )
             })}
           </nav>
-
-          <span className="hidden md:inline-flex items-center gap-1.5 text-[11px] font-medium tracking-wider uppercase text-pine shrink-0">
-            <Lock className="w-3.5 h-3.5" />
-            100% Secure
-          </span>
-          <span className="md:hidden w-6 shrink-0" aria-hidden="true" />
         </div>
       ) : (
         /* Main storefront header */

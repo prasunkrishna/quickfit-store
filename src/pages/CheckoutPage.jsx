@@ -317,26 +317,26 @@ export function CheckoutPage() {
           {/* Delivery address */}
           <section className="border border-hairline p-5 space-y-4" aria-label="Delivery address">
             <div className="flex items-center justify-between gap-2 pb-3 border-b border-hairline">
-              <div className="flex items-center gap-2">
-                <MapPin className="w-4 h-4 text-burgundy" />
-                <h2 className="text-xs font-bold uppercase tracking-[0.12em] text-charcoal">
+              <div className="flex items-center gap-1.5 sm:gap-2 min-w-0">
+                <MapPin className="w-4 h-4 text-burgundy shrink-0" />
+                <h2 className="text-[11px] sm:text-xs font-bold uppercase tracking-[0.1em] sm:tracking-[0.12em] text-charcoal whitespace-nowrap">
                   Delivery address
                 </h2>
               </div>
-              <div className="flex items-center gap-3 text-[11px] font-bold uppercase tracking-wider">
+              <div className="flex items-center gap-2.5 sm:gap-3 text-[11px] font-bold uppercase tracking-wider shrink-0">
                 <button
                   type="button"
                   onClick={() => setAddressPickerOpen((v) => !v)}
-                  className="text-charcoal hover:text-burgundy underline underline-offset-2 cursor-pointer"
+                  className="text-charcoal hover:text-burgundy underline underline-offset-2 cursor-pointer whitespace-nowrap"
                 >
                   {addressPickerOpen ? 'Done' : 'Change'}
                 </button>
                 <button
                   type="button"
                   onClick={() => setAddressModalOpen(true)}
-                  className="inline-flex items-center gap-1 text-burgundy hover:underline cursor-pointer"
+                  className="inline-flex items-center gap-0.5 sm:gap-1 text-burgundy hover:underline cursor-pointer whitespace-nowrap"
                 >
-                  <Plus className="w-3.5 h-3.5" />
+                  <Plus className="w-3.5 h-3.5 shrink-0" />
                   Add new
                 </button>
               </div>
@@ -430,11 +430,13 @@ export function CheckoutPage() {
 
           {/* Myntra-inspired vertical left tab payment container */}
           <section className="border border-hairline" aria-label="Choose payment mode">
-            <div className="px-5 py-3.5 border-b border-hairline flex items-center justify-between gap-2 bg-snow">
+            <div className="px-4 sm:px-5 py-3.5 border-b border-hairline flex flex-wrap items-center justify-between gap-x-2 gap-y-0.5 bg-snow">
               <h2 className="text-xs font-bold uppercase tracking-[0.12em] text-charcoal">
                 Choose payment mode
               </h2>
-              <span className="text-[11px] text-muted">Simulated · Never saved</span>
+              <span className="text-[10px] sm:text-[11px] text-muted whitespace-nowrap">
+                Simulated · Never saved
+              </span>
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-12">
@@ -799,7 +801,7 @@ export function CheckoutPage() {
                     type="button"
                     onClick={handlePay}
                     disabled={!paymentValid || isProcessing}
-                    className="w-full min-h-[48px] bg-charcoal text-canvas text-xs font-bold uppercase tracking-[0.14em] hover:bg-burgundy transition-colors cursor-pointer disabled:bg-slate/40 disabled:cursor-not-allowed tabular-nums"
+                    className="w-full min-h-[48px] bg-charcoal text-canvas text-xs font-bold uppercase tracking-[0.14em] hover:bg-burgundy transition-colors cursor-pointer disabled:bg-hairline disabled:text-muted disabled:cursor-not-allowed tabular-nums"
                   >
                     {activeMethod === 'cod'
                       ? `Place COD order · ${formatINR(totals.amountPayable)}`
@@ -879,7 +881,7 @@ export function CheckoutPage() {
             type="button"
             onClick={handlePay}
             disabled={!paymentValid || isProcessing}
-            className="flex-1 max-w-[220px] min-h-[44px] px-4 bg-charcoal text-canvas text-xs font-bold uppercase tracking-[0.12em] cursor-pointer disabled:bg-slate/40 disabled:cursor-not-allowed tabular-nums"
+            className="flex-1 max-w-[220px] min-h-[44px] px-4 bg-charcoal text-canvas text-xs font-bold uppercase tracking-[0.12em] cursor-pointer disabled:bg-hairline disabled:text-muted disabled:cursor-not-allowed tabular-nums"
           >
             {activeMethod === 'cod'
               ? `Place order · ${formatINR(totals.amountPayable)}`

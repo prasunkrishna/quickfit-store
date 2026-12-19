@@ -244,7 +244,7 @@ export function CouponsPage() {
               setCodeInput(e.target.value.toUpperCase())
               if (error) setError('')
             }}
-            placeholder="Enter coupon code (e.g. WEAR15)"
+            placeholder="Enter code (e.g. WEAR15)"
             className="flex-1 min-h-[46px] px-3 text-sm uppercase tracking-wider placeholder:normal-case placeholder:tracking-normal bg-transparent outline-none"
             aria-invalid={Boolean(error)}
           />
